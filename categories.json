@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Men's Fashion",
+    "slug": "mens-fashion",
+    "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Women's Fashion",
+    "slug": "womens-fashion",
+    "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Electronics",
+    "slug": "electronics",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Smartphones",
+    "slug": "smartphones",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Laptops & Computers",
+    "slug": "laptops-computers",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Furniture",
+    "slug": "furniture",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Home Decor",
+    "slug": "home-decor",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Kitchen & Dining",
+    "slug": "kitchen-dining",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "Sports & Fitness",
+    "slug": "sports-fitness",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "name": "Footwear",
+    "slug": "footwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "name": "Books & Stationery",
+    "slug": "books-stationery",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "name": "Beauty & Skincare",
+    "slug": "beauty-skincare",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "name": "Watches & Accessories",
+    "slug": "watches-accessories",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "name": "Bags & Luggage",
+    "slug": "bags-luggage",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "name": "Toys & Games",
+    "slug": "toys-games",
+    "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "name": "Groceries",
+    "slug": "groceries",
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "name": "Automotive",
+    "slug": "automotive",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "name": "Cameras & Photography",
+    "slug": "cameras-photography",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "name": "Musical Instruments",
+    "slug": "musical-instruments",
+    "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=640&h=480&fit=crop",
+    "creationAt": "2026-06-01T08:00:00.000Z",
+    "updatedAt": "2026-06-01T08:00:00.000Z"
+  }
+]
